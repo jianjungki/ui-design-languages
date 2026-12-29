@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An interactive field guide to six interface design languages: Apple HIG, Material 3, Fluent 2, Carbon, Atlassian, and Ant Design.">
+  <meta name="theme-color" content="#f3f0e8">
+  <title>Six ways to make it clear — Interface Field Guide</title>
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="../assets/tokens/apple-hig.css">
+  <link rel="stylesheet" href="../assets/tokens/material-3.css">
+  <link rel="stylesheet" href="../assets/tokens/fluent-2.css">
+  <link rel="stylesheet" href="../assets/tokens/carbon.css">
+  <link rel="stylesheet" href="../assets/tokens/atlassian.css">
+  <link rel="stylesheet" href="../assets/tokens/ant-design.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/guide.css">
+  <link rel="stylesheet" href="css/demos.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#field-guide">Skip to the field guide</a>
+  <div id="top" class="page">
+    <header class="masthead wrap">
+      <a class="brand" href="#top" aria-label="Interface Field Guide home">
+        <span class="brand-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span>Interface<br>Field Guide</span>
+      </a>
+      <nav class="top-nav" aria-label="Primary">
+        <a href="#field-guide">The six voices</a>
+        <a href="#practice">Practice notes</a>
+      </nav>
+      <div class="mast-actions">
+        <span class="edition">Vol. 01 <i></i> 2026</span>
+        <button class="theme-button" id="theme-toggle" type="button" aria-label="Switch to dark color scheme">
+          <span class="theme-dot" aria-hidden="true"></span>
+          <span class="theme-label">Dim the lights</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="overline"><span>Design field notes</span><i></i><span>No. 001—006</span></p>
+          <h1 id="hero-title">One product.<br><em>Six points of view.</em></h1>
+          <p class="hero-intro">Six influential interface languages, side by side. Not a list of trends—a way to see what each one notices, what it removes, and how it changes the feel of a real task.</p>
+          <a class="text-arrow" href="#field-guide">Explore the field guide <span aria-hidden="true">↓</span></a>
+        </div>
+        <aside class="brief-board" aria-labelledby="brief-title">
+          <div class="brief-topline"><span id="brief-title">Find your starting point</span><span class="brief-index">01 / 03</span></div>
+          <h2>What are you making?</h2>
+          <div class="brief-options" role="group" aria-label="Choose a product brief">
+            <button type="button" class="brief-option" data-brief="roomy" aria-pressed="true">
+              <span class="brief-number">A</span><span><strong>A calm personal space</strong><small>Collections, reading, everyday rituals</small></span><i aria-hidden="true">↗</i>
+            </button>
+            <button type="button" class="brief-option" data-brief="desktop" aria-pressed="false">
+              <span class="brief-number">B</span><span><strong>A focused desktop tool</strong><small>Planning, writing, getting things done</small></span><i aria-hidden="true">↗</i>
+            </button>
+            <button type="button" class="brief-option" data-brief="data" aria-pressed="false">
+              <span class="brief-number">C</span><span><strong>A serious data workbench</strong><small>Teams, customers, operations at scale</small></span><i aria-hidden="true">↗</i>
+            </button>
+          </div>
+          <div class="brief-result" aria-live="polite" aria-atomic="true">
+            <div class="result-orbit" aria-hidden="true"><span></span></div>
+            <div><small>Try starting with</small><strong data-brief-result>Apple HIG · or Material 3</strong><p data-brief-reason>A quiet content stage first; Material 3 is the more expressive alternative.</p></div>
+            <button type="button" class="brief-jump" data-brief-jump aria-label="Open recommended language in the field guide">See it live <span aria-hidden="true">→</span></button>
+          </div>
+        </aside>
+      </section>
+
+      <section id="field-guide" class="field-guide" aria-labelledby="guide-title">
+        <div class="wrap">
+          <header class="section-header">
+            <div><p class="overline"><span>01</span><i></i><span>The field guide</span></p><h2 id="guide-title">Character has a <em>signature.</em></h2></div>
+            <p>Switch between the same kind of product moment, imagined six ways. Notice not just how each one looks, but what it makes easy.</p>
+          </header>
+
+          <div class="language-tabs" role="tablist" aria-label="Choose a design language">
+            <button id="tab-apple-hig" role="tab" aria-selected="true" aria-controls="panel-apple-hig" tabindex="0" data-language="apple-hig" type="button">
+              <span class="tab-no">01</span><span class="tab-shape shape-apple" aria-hidden="true"></span><span class="tab-copy"><strong>Apple HIG</strong><small>Quiet by design</small></span>
+            </button>
+            <button id="tab-material-3" role="tab" aria-selected="false" aria-controls="panel-material-3" tabindex="-1" data-language="material-3" type="button">
+              <span class="tab-no">02</span><span class="tab-shape shape-material" aria-hidden="true"></span><span class="tab-copy"><strong>Material 3</strong><small>Color with purpose</small></span>
+            </button>
+            <button id="tab-fluent-2" role="tab" aria-selected="false" aria-controls="panel-fluent-2" tabindex="-1" data-language="fluent-2" type="button">
+              <span class="tab-no">03</span><span class="tab-shape shape-fluent" aria-hidden="true"></span><span class="tab-copy"><strong>Fluent 2</strong><small>Focused, not sterile</small></span>
+            </button>
+            <button id="tab-carbon" role="tab" aria-selected="false" aria-controls="panel-carbon" tabindex="-1" data-language="carbon" type="button">
+              <span class="tab-no">04</span><span class="tab-shape shape-carbon" aria-hidden="true"></span><span class="tab-copy"><strong>Carbon</strong><small>Clarity at full resolution</small></span>
+            </button>
+            <button id="tab-atlassian" role="tab" aria-selected="false" aria-controls="panel-atlassian" tabindex="-1" data-language="atlassian" type="button">
+              <span class="tab-no">05</span><span class="tab-shape shape-atlassian" aria-hidden="true"></span><span class="tab-copy"><strong>Atlassian</strong><small>Work, in motion</small></span>
+            </button>
+            <button id="tab-ant-design" role="tab" aria-selected="false" aria-controls="panel-ant-design" tabindex="-1" data-language="ant-design" type="button">
+              <span class="tab-no">06</span><span class="tab-shape shape-ant" aria-hidden="true"></span><span class="tab-copy"><strong>Ant Design</strong><small>From filter to decision</small></span>
+            </button>
+          </div>
+
+          <div class="guide-stage" data-language="apple-hig">
+            <header class="stage-meta">
+              <div><p class="stage-kicker" data-meta-kicker>Quiet by design.</p><p class="stage-title"><span data-meta-name>Apple HIG</span> <small data-meta-short>Human Interface Guidelines</small></p></div>
+              <p class="stage-live"><i aria-hidden="true"></i> Live specimen <span>Original demo · not a vendor screen</span></p>
+            </header>
+
+            <div class="specimen-arena">
+              <span class="arena-note top" aria-hidden="true">Try the controls — this is a working specimen</span>
+              <div id="panel-apple-hig" class="demo-panel" role="tabpanel" aria-labelledby="tab-apple-hig" tabindex="0">
+                <article class="demo apple-demo" aria-label="Secluded shores journal — Apple HIG inspired specimen">
+                  <aside class="apple-rail" aria-label="Journal navigation">
+                    <div class="apple-logo"><span class="apple-mark" aria-hidden="true"></span><strong>Fieldnotes</strong></div>
+                    <nav aria-label="Journal views">
+                      <ul><li class="active"><a href="#panel-apple-hig" aria-current="page">Collections</a></li><li><a href="#panel-apple-hig">Places</a></li><li><a href="#panel-apple-hig">Journal</a></li></ul>
+                    </nav>
+                    <div class="apple-profile"><span class="avatar avatar-sage" aria-hidden="true">MO</span><span><strong>Mara Okafor</strong><small>Journal keeper</small></span></div>
+                  </aside>
+                  <div class="apple-main">
+                    <div class="apple-main-head"><span>MY JOURNAL</span><button class="icon-button" type="button" data-demo-message="Fieldnotes is all caught up." aria-label="Journal options">•••</button></div>
+                    <div class="apple-story">
+                      <div class="apple-landscape" role="img" aria-label="A hazy layered mountain lake in muted blues and warm sand">
+                        <span class="sun"></span><span class="ridge ridge-back"></span><span class="ridge ridge-front"></span><span class="water"></span>
+                        <div class="apple-counter"><strong data-apple-count>12</strong><span>saved places</span></div>
+                      </div>
+                      <div class="apple-narrative">
+                        <p class="apple-eyebrow">COLLECTION 08 <span>·</span> PACIFIC NORTHWEST</p>
+                        <h3>Secluded <em>shores.</em></h3>
+                        <p>Quiet places, kept close. A small field journal for the shores that stay with you—saved by hand, sorted with care.</p>
+                        <div class="apple-actions"><button type="button" class="apple-primary" data-apple-add>Add a place <span aria-hidden="true">＋</span></button><span class="apple-saved-note"><i aria-hidden="true">✓</i> Synced just now</span></div>
+                      </div>
+                    </div>
+                    <div class="apple-bottom">
+                      <div class="apple-block-head"><div><small>IN THIS COLLECTION</small><strong>Notes from the waterline</strong></div>
+                        <div class="apple-filter" role="group" aria-label="Filter saved places"><button type="button" aria-pressed="true" data-apple-filter="all">All</button><button type="button" aria-pressed="false" data-apple-filter="coast">Coast</button><button type="button" aria-pressed="false" data-apple-filter="forest">Forest</button></div>
+                      </div>
+                      <div class="apple-notes">
+                        <article class="apple-note" data-apple-kind="coast"><div class="note-art note-tide" aria-hidden="true"><span></span></div><div><small>01 · COAST</small><strong>Salt &amp; pine</strong><p>Cape Lookout, OR</p></div></article>
+                        <article class="apple-note" data-apple-kind="forest"><div class="note-art note-fern" aria-hidden="true"><span></span></div><div><small>02 · FOREST</small><strong>After the rain</strong><p>Hoh Rainforest, WA</p></div></article>
+                        <article class="apple-note" data-apple-kind="coast"><div class="note-art note-stone" aria-hidden="true"><span></span></div><div><small>03 · COAST</small><strong>Low tide, long light</strong><p>Ruby Beach, WA</p></div></article>
+                        <p class="apple-empty" data-apple-empty hidden>No places with that note yet.</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="apple-floating"><span aria-hidden="true">◌</span> Saved on this device</div>
+                </article>
+              </div>
+
+              <div id="panel-material-3" class="demo-panel" role="tabpanel" aria-labelledby="tab-material-3" tabindex="0" hidden>
+                <article class="demo m3-demo" aria-label="Sprout garden journal — Material 3 inspired specimen">
+                  <header class="m3-header"><a class="m3-brand" href="#panel-material-3"><span class="m3-leaf" aria-hidden="true">✦</span>sprout</a><nav aria-label="Garden views"><a href="#panel-material-3" aria-current="page">Today</a><a href="#panel-material-3">My garden</a><a href="#panel-material-3">Discover</a></nav><div class="m3-you"><button class="m3-icon-button" type="button" aria-label="Notifications" data-demo-message="One new bloom since yesterday.">◌</button><span class="avatar avatar-peach" aria-hidden="true">JN</span></div></header>
+                  <div class="m3-layout">
+                    <aside class="m3-greeting"><p class="m3-eyebrow">GOOD EVENING, JORDAN</p><h3>A little care.<br><em>A lot of life.</em></h3><p>Seven days of showing up for your plants. That's something worth growing.</p></aside>
+                    <div class="m3-main">
+                      <section class="m3-hero" aria-label="Today's care">
+                        <div><p class="m3-eyebrow">TODAY'S RITUAL</p><h4>Time for a drink.</h4><p>Fern and Basil are ready for a little water.</p><button type="button" class="m3-primary" data-m3-water><span aria-hidden="true">♧</span> Log today's care</button></div>
+                        <div class="m3-picture" aria-hidden="true"><span class="m3-blob-l"></span><span class="m3-blob-c"></span><span class="m3-stem"></span><span class="m3-leaf-a"></span><span class="m3-leaf-b"></span><span class="m3-pot"></span></div>
+                      </section>
+                      <div class="m3-chips" role="group" aria-label="Choose a garden filter"><button type="button" aria-pressed="true" data-m3-filter="all"><span aria-hidden="true">✓</span>All plants</button><button type="button" aria-pressed="false" data-m3-filter="thirsty">Needs water</button><button type="button" aria-pressed="false" data-m3-filter="happy">Happy today</button></div>
+                        <div class="m3-plants" role="status">
+                        <article class="m3-plant" data-m3-kind="thirsty"><div class="m3-plant-art art-coral" aria-hidden="true"><span>◒</span></div><div><small>THIRSTY</small><strong>Nest Fern</strong><p>Sunlight: bright, indirect</p></div><span class="m3-status" aria-label="Needs water">Water today</span></article>
+                        <article class="m3-plant" data-m3-kind="happy"><div class="m3-plant-art art-mint" aria-hidden="true"><span>✦</span></div><div><small>HAPPY</small><strong>Sweet Basil</strong><p>New leaves since Monday</p></div><span class="m3-status" aria-label="Happy today">Feeling good</span></article>
+                        <article class="m3-plant" data-m3-kind="thirsty"><div class="m3-plant-art art-iris" aria-hidden="true"><span>◍</span></div><div><small>THIRSTY</small><strong>Rubber Plant</strong><p>Wait one more day</p></div><span class="m3-status" aria-label="Needs water">Check soil</span></article>
+                        <p class="m3-empty" data-m3-empty hidden>Nothing here right now. Check back after a little care.</p>
+                      </div>
+                      <div class="m3-streak"><span class="m3-streak-mark" aria-hidden="true">7</span><div><strong>Four more days to a full week of care</strong><p>Small things, done often.</p></div><span class="m3-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div id="panel-fluent-2" class="demo-panel" role="tabpanel" aria-labelledby="tab-fluent-2" tabindex="0" hidden>
+                <article class="demo fluent-demo" aria-label="Arbor daily planner — Fluent 2 inspired specimen">
+                  <header class="fluent-bar"><div class="fluent-brand"><span aria-hidden="true">A</span>arbor</div><div class="fluent-search"><span aria-hidden="true">⌕</span><input type="search" aria-label="Search Arbor" placeholder="Search workspace" data-fluent-search></div><div class="fluent-user"><span class="fluent-sync">All changes saved</span><span class="avatar avatar-blue" aria-hidden="true">AK</span></div></header>
+                  <div class="fluent-layout">
+                    <aside class="fluent-nav" aria-label="Arbor navigation"><p>WORKSPACE</p><ul><li><a href="#panel-fluent-2" aria-current="page"><span aria-hidden="true">▤</span>Today</a></li><li><a href="#panel-fluent-2"><span aria-hidden="true">✓</span>My tasks</a></li><li><a href="#panel-fluent-2"><span aria-hidden="true">▦</span>Calendar</a></li><li><a href="#panel-fluent-2"><span aria-hidden="true">◇</span>Files</a></li></ul><p>SPACES</p><ul class="fluent-spaces"><li><a href="#panel-fluent-2"><i class="space-dot blue"></i>Product studio</a></li><li><a href="#panel-fluent-2"><i class="space-dot clay"></i>Personal</a></li></ul></aside>
+                    <div class="fluent-main">
+                      <div class="fluent-title-row"><div><p class="fluent-eyebrow">MONDAY, OCTOBER 12 <span>·</span> YOUR DAY</p><h3>Bring the week<br>into focus.</h3><p class="fluent-intro">Good morning, Alex. Here are the three things that would make today feel complete.</p></div><div class="fluent-day-progress"><div class="fluent-ring" aria-label="Two of five tasks complete"><span><strong data-fluent-done>2</strong><small>of 5 done</small></span></div></div></div>
+                      <div class="fluent-focus"><span class="fluent-focus-icon" aria-hidden="true">◷</span><div><small>NEXT FOCUS BLOCK · 10:00–11:30</small><strong>Brand narrative — first draft</strong></div><button type="button" class="fluent-primary" data-fluent-start>Start focus session <span aria-hidden="true">→</span></button></div>
+                      <div class="fluent-task-head"><div><h4>Today</h4><span data-fluent-progress-label>3 left to make a good day</span></div><span class="fluent-sort">Due today <span aria-hidden="true">⌄</span></span></div>
+                      <div class="fluent-tasks">
+                        <div class="fluent-task is-done"><button type="button" role="checkbox" aria-checked="true" aria-label="Mark Consumer research synthesis as not done" data-fluent-task></button><div><strong>Consumer research synthesis</strong><p>Product studio <span>·</span> 25 min</p></div><span class="fluent-tag">Deep work</span></div>
+                        <div class="fluent-task is-done"><button type="button" role="checkbox" aria-checked="true" aria-label="Mark Reply to the studio team as not done" data-fluent-task></button><div><strong>Reply to the studio team</strong><p>Product studio <span>·</span> 5 min</p></div><span class="fluent-tag">Quick</span></div>
+                        <div class="fluent-task"><button type="button" role="checkbox" aria-checked="false" aria-label="Mark Draft brand narrative as done" data-fluent-task></button><div><strong>Draft brand narrative</strong><p>Product studio <span>·</span> 45 min</p></div><span class="fluent-tag">Deep work</span></div>
+                        <div class="fluent-task"><button type="button" role="checkbox" aria-checked="false" aria-label="Mark Review launch checklist as done" data-fluent-task></button><div><strong>Review launch checklist</strong><p>Website refresh <span>·</span> 20 min</p></div><span class="fluent-tag">Review</span></div>
+                        <div class="fluent-task"><button type="button" role="checkbox" aria-checked="false" aria-label="Mark Clear the inbox as done" data-fluent-task></button><div><strong>Clear the inbox</strong><p>Personal <span>·</span> 15 min</p></div><span class="fluent-tag">Quick</span></div>
+                      </div>
+                    </div>
+                    <aside class="fluent-side"><div class="fluent-agenda"><p>UP NEXT</p><time>10:00</time><strong>Brand narrative</strong><span>Focus block · 1 hr 30 min</span><div class="fluent-rule"></div><time>13:30</time><strong>Design critique</strong><span>Studio room · 45 min</span></div><p class="fluent-quote">What you do first <em>sets the tone.</em></p></aside>
+                  </div>
+                </article>
+              </div>
+
+              <div id="panel-carbon" class="demo-panel" role="tabpanel" aria-labelledby="tab-carbon" tabindex="0" hidden>
+                <article class="demo carbon-demo" aria-label="Northstar service operations — Carbon inspired specimen">
+                  <header class="carbon-global"><div class="carbon-brand"><span aria-hidden="true">N</span><strong>Northstar</strong><i>/</i><span>Operations</span></div><span class="carbon-env">US SOUTH · PRODUCTION</span><span class="carbon-user"><i class="carbon-live"></i>Connected <span class="avatar avatar-square" aria-hidden="true">LC</span></span></header>
+                  <div class="carbon-body">
+                    <div class="carbon-title-row"><div><p class="carbon-eyebrow">OPERATIONS / OBSERVABILITY</p><h3>Service overview</h3><p>Live health across your customer-facing systems. <span>Updated 4 seconds ago</span></p></div><div class="carbon-title-actions"><button type="button" class="carbon-tertiary" data-carbon-refresh>↻ Refresh</button><button type="button" class="carbon-primary" data-demo-message="Report queued for the operations team.">＋ Create report</button></div></div>
+                    <div class="carbon-banner" role="status"><span class="carbon-banner-icon" aria-hidden="true">!</span><div><strong>1 service requires attention</strong><p>Checkout errors are above the operating threshold.</p></div><button type="button" data-carbon-attention>View service <span aria-hidden="true">→</span></button></div>
+                    <section class="carbon-metrics" aria-label="Service metrics">
+                      <div><p>Availability</p><strong>99.97<small>%</small></strong><span><b>↑ 0.02%</b> vs last week</span></div>
+                      <div><p>Requests</p><strong>8.42<small>M</small></strong><span>in the last 24 hours</span></div>
+                      <div><p>Median latency</p><strong>124<small>ms</small></strong><span>p50 across all services</span></div>
+                      <div><p>Open incidents</p><strong data-carbon-incidents>1</strong><span><b class="carbon-warn-text">1 critical</b> · 0 warning</span></div>
+                    </section>
+                    <div class="carbon-table-heading"><div><h4>Service health</h4><p><span data-carbon-visible>5</span> services · last 15 minutes</p></div><div class="carbon-filters" role="group" aria-label="Filter service health"><button type="button" aria-pressed="true" data-carbon-filter="all">All services</button><button type="button" aria-pressed="false" data-carbon-filter="attention">Needs attention</button></div></div>
+                    <div class="carbon-table-wrap" tabindex="0" role="region" aria-label="Scrollable service health table">
+                      <table class="carbon-table"><thead><tr><th scope="col">Service</th><th scope="col">Status</th><th scope="col">Latency · p95</th><th scope="col">Error rate</th><th scope="col">Requests / min</th><th scope="col">Load trend</th></tr></thead>
+                        <tbody>
+                          <tr data-carbon-row="health"><td><button type="button" class="carbon-service" data-carbon-service="Identity">Identity</button><code>identity-api</code></td><td><span class="carbon-status ok"><i aria-hidden="true">●</i>Operational</span></td><td>182 ms</td><td>0.02%</td><td>3,240</td><td><span class="carbon-bars bars-calm" aria-label="Stable load"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td></tr>
+                          <tr data-carbon-row="health"><td><button type="button" class="carbon-service" data-carbon-service="Catalog">Catalog</button><code>catalog-api</code></td><td><span class="carbon-status ok"><i aria-hidden="true">●</i>Operational</span></td><td>96 ms</td><td>0.01%</td><td>1,880</td><td><span class="carbon-bars bars-calm" aria-label="Stable load"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td></tr>
+                          <tr data-carbon-row="attention"><td><button type="button" class="carbon-service" data-carbon-service="Checkout">Checkout</button><code>checkout-api</code></td><td><span class="carbon-status bad"><i aria-hidden="true">▲</i>Degraded</span></td><td>642 ms</td><td>2.34%</td><td>1,520</td><td><span class="carbon-bars bars-alert" aria-label="Elevated load"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td></tr>
+                          <tr data-carbon-row="health"><td><button type="button" class="carbon-service" data-carbon-service="Payments">Payments</button><code>payments-api</code></td><td><span class="carbon-status ok"><i aria-hidden="true">●</i>Operational</span></td><td>248 ms</td><td>0.06%</td><td>1,420</td><td><span class="carbon-bars bars-calm" aria-label="Stable load"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td></tr>
+                          <tr data-carbon-row="health"><td><button type="button" class="carbon-service" data-carbon-service="Notifications">Notifications</button><code>notify-worker</code></td><td><span class="carbon-status ok"><i aria-hidden="true">●</i>Operational</span></td><td>118 ms</td><td>0.03%</td><td>360</td><td><span class="carbon-bars bars-calm" aria-label="Stable load"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td></tr>
+                        </tbody>
+                      </table>
+                    </div>
+                    <p class="carbon-selection" data-carbon-selection>Select a service name for its runbook.</p>
+                  </div>
+                </article>
+              </div>
+
+              <div id="panel-atlassian" class="demo-panel" role="tabpanel" aria-labelledby="tab-atlassian" tabindex="0" hidden>
+                <article class="demo atlas-demo" aria-label="Tandem website launch board — Atlassian inspired specimen">
+                  <div class="atlas-app">
+                    <aside class="atlas-nav" aria-label="Tandem navigation"><a class="atlas-brand" href="#panel-atlassian"><span aria-hidden="true">T</span>tandem</a><button type="button" class="atlas-workspace" data-demo-message="Workspace switcher opened in this specimen."><span class="avatar avatar-purple" aria-hidden="true">S</span><span><small>WORKSPACE</small><strong>Studio North</strong></span><i aria-hidden="true">⌄</i></button><nav aria-label="Project views"><p>PLAN</p><ul><li><a href="#panel-atlassian"><i aria-hidden="true">◇</i>Overview</a></li><li><a href="#panel-atlassian" aria-current="page"><i aria-hidden="true">▦</i>Board</a></li><li><a href="#panel-atlassian"><i aria-hidden="true">☷</i>Backlog</a></li><li><a href="#panel-atlassian"><i aria-hidden="true">◴</i>Timeline</a></li></ul><p>LEARN</p><ul><li><a href="#panel-atlassian"><i aria-hidden="true">▥</i>Reports</a></li><li><a href="#panel-atlassian"><i aria-hidden="true">⚙</i>Project settings</a></li></ul></nav><div class="atlas-nav-foot"><span class="avatar avatar-blue" aria-hidden="true">MK</span><span><strong>Mia Kim</strong><small>Product lead</small></span><span aria-hidden="true">•••</span></div></aside>
+                    <div class="atlas-main">
+                      <header class="atlas-top"><p><span>Projects</span> <i>/</i> Website launch</p><div><button type="button" class="atlas-icon" aria-label="Search project" data-demo-message="Search is ready for a query.">⌕</button><span class="atlas-member-stack" aria-label="Four project members"><span class="avatar avatar-sand" aria-hidden="true">JL</span><span class="avatar avatar-teal" aria-hidden="true">RN</span><span class="avatar avatar-purple" aria-hidden="true">MK</span><span class="avatar avatar-more" aria-hidden="true">+1</span></span><button type="button" class="atlas-primary" data-atlas-add>＋ Create work item</button></div></header>
+                      <div class="atlas-heading"><div><h3>Website launch</h3><p><span class="atlas-sprint">Sprint 14</span><span>4 columns · <span data-atlas-count>6</span> items</span></p></div><div class="atlas-filters" role="group" aria-label="Filter work items"><button type="button" aria-pressed="true" data-atlas-filter="all">All work</button><button type="button" aria-pressed="false" data-atlas-filter="mine">My work</button></div></div>
+                      <div class="atlas-board" role="region" aria-label="Website launch board. Scroll horizontally to see every column." tabindex="0">
+                        <section class="atlas-column" data-atlas-column="backlog" aria-label="To do"><header><span class="atlas-col-dot dot-todo"></span><h4>To do</h4><span class="atlas-count" data-atlas-count-col="backlog">2</span><button type="button" aria-label="Add work to To do" data-atlas-quick-add>＋</button></header><div class="atlas-stack">
+                          <button type="button" class="atlas-card" data-atlas-card="NVA-128" data-atlas-owner="mine" aria-pressed="false"><span class="atlas-type">◇ STORY</span><strong>Publish the pricing page</strong><p>Clear plans for every team size.</p><footer><span class="atlas-points">3</span><span class="avatar avatar-sand" aria-label="Assigned to Jonah Lee">JL</span></footer></button>
+                          <button type="button" class="atlas-card" data-atlas-card="NVA-130" data-atlas-owner="mine" aria-pressed="false"><span class="atlas-type">✓ TASK</span><strong>Write launch-day social posts</strong><p>Three short posts with a point of view.</p><footer><span class="atlas-points">2</span><span class="avatar avatar-purple" aria-label="Assigned to Mia Kim">MK</span></footer></button>
+                        </div></section>
+                        <section class="atlas-column" data-atlas-column="progress" aria-label="In progress"><header><span class="atlas-col-dot dot-progress"></span><h4>In progress</h4><span class="atlas-count" data-atlas-count-col="progress">2</span><button type="button" aria-label="Add work to In progress" data-atlas-quick-add>＋</button></header><div class="atlas-stack">
+                          <button type="button" class="atlas-card" data-atlas-card="NVA-124" data-atlas-owner="mine" aria-pressed="false"><span class="atlas-type">◇ STORY</span><strong>Bring product tours to life</strong><p>Show the product doing the work.</p><footer><span class="atlas-points">5</span><span class="avatar avatar-purple" aria-label="Assigned to Mia Kim">MK</span></footer></button>
+                          <button type="button" class="atlas-card" data-atlas-card="NVA-127" data-atlas-owner="other" aria-pressed="false"><span class="atlas-type">✓ TASK</span><strong>Polish responsive navigation</strong><p>Make small screens feel intentional.</p><footer><span class="atlas-points">3</span><span class="avatar avatar-teal" aria-label="Assigned to Ravi Nair">RN</span></footer></button>
+                        </div></section>
+                        <section class="atlas-column" data-atlas-column="review" aria-label="In review"><header><span class="atlas-col-dot dot-review"></span><h4>In review</h4><span class="atlas-count" data-atlas-count-col="review">1</span><button type="button" aria-label="Add work to In review" data-atlas-quick-add>＋</button></header><div class="atlas-stack">
+                          <button type="button" class="atlas-card" data-atlas-card="NVA-121" data-atlas-owner="other" aria-pressed="false"><span class="atlas-type">◇ STORY</span><strong>Finalize the customer story</strong><p>One clear proof point, beautifully told.</p><footer><span class="atlas-points">3</span><span class="avatar avatar-blue" aria-label="Assigned to Alex Morgan">AM</span></footer></button>
+                        </div></section>
+                        <section class="atlas-column" data-atlas-column="done" aria-label="Done"><header><span class="atlas-col-dot dot-done"></span><h4>Done</h4><span class="atlas-count" data-atlas-count-col="done">1</span><button type="button" aria-label="Add work to Done" data-atlas-quick-add>＋</button></header><div class="atlas-stack">
+                          <button type="button" class="atlas-card is-finished" data-atlas-card="NVA-118" data-atlas-owner="mine" aria-pressed="false"><span class="atlas-type">✓ TASK</span><strong>Agree on the launch narrative</strong><p>The story everyone can rally behind.</p><footer><span class="atlas-points">3</span><span class="avatar avatar-purple" aria-label="Assigned to Mia Kim">MK</span></footer></button>
+                        </div></section>
+                      </div>
+                      <p class="atlas-selection" data-atlas-selection><span aria-hidden="true">↳</span> Select a work item to see its status.</p>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div id="panel-ant-design" class="demo-panel" role="tabpanel" aria-labelledby="tab-ant-design" tabindex="0" hidden>
+                <article class="demo ant-demo" aria-label="Orbital customer directory — Ant Design inspired specimen">
+                  <div class="ant-app">
+                    <aside class="ant-nav" aria-label="Orbital navigation"><a class="ant-brand" href="#panel-ant-design"><span aria-hidden="true">◉</span>Orbital</a><p>WORKSPACE</p><nav aria-label="Orbital views"><ul><li><a href="#panel-ant-design"><span aria-hidden="true">⌂</span>Overview</a></li><li><a href="#panel-ant-design" aria-current="page"><span aria-hidden="true">▤</span>Customers</a></li><li><a href="#panel-ant-design"><span aria-hidden="true">▦</span>Orders</a></li><li><a href="#panel-ant-design"><span aria-hidden="true">◫</span>Reports</a></li></ul></nav><p>MANAGE</p><nav aria-label="Orbital management"><ul><li><a href="#panel-ant-design"><span aria-hidden="true">⚙</span>Settings</a></li><li><a href="#panel-ant-design"><span aria-hidden="true">? </span>Help center</a></li></ul></nav><div class="ant-nav-bottom"><span class="avatar avatar-blue" aria-hidden="true">ET</span><span><strong>Evan Taylor</strong><small>Administrator</small></span></div></aside>
+                    <div class="ant-main">
+                      <header class="ant-topbar"><p><span>Workspace</span><i>/</i><strong>Customers</strong></p><div><span class="ant-top-hint">All systems normal <i aria-hidden="true"></i></span><button type="button" class="ant-icon-btn" aria-label="Help" data-demo-message="Tip: filter by Overdue to find accounts that need attention.">?</button><span class="avatar avatar-blue" aria-hidden="true">ET</span></div></header>
+                      <div class="ant-content">
+                        <div class="ant-title-row"><div><h3>Customer directory</h3><p>Find an account, understand its health, and decide what to do next.</p></div><button type="button" class="ant-primary" data-ant-new>＋ New customer</button></div>
+                        <div class="ant-stats"><div><span class="ant-stat-icon tone-iris" aria-hidden="true">◫</span><div><small>TOTAL ACCOUNTS</small><strong>6</strong></div></div><div><span class="ant-stat-icon tone-green" aria-hidden="true">◉</span><div><small>ACTIVE</small><strong>4</strong></div></div><div><span class="ant-stat-icon tone-amber" aria-hidden="true">◔</span><div><small>NEEDS ATTENTION</small><strong>2</strong></div></div><div><span class="ant-stat-icon tone-blue" aria-hidden="true">↗</span><div><small>MONTHLY REVENUE</small><strong>$7,150</strong></div></div></div>
+                        <section class="ant-list-card" aria-labelledby="ant-list-title">
+                          <h2 id="ant-list-title" class="ant-sr">Customer list</h2>
+                          <div class="ant-toolbar"><div class="ant-field ant-search-field"><label for="ant-search">Search</label><div><span aria-hidden="true">⌕</span><input id="ant-search" type="search" placeholder="Search customers or plans" data-ant-search></div></div><div class="ant-field"><label for="ant-status">Status</label><select id="ant-status" data-ant-status><option value="all">All statuses</option><option value="Active">Active</option><option value="Trial">Trial</option><option value="Overdue">Overdue</option></select></div><button type="button" class="ant-default" data-ant-reset>Reset filters</button><span class="ant-result-count" aria-live="polite"><span data-ant-count>6</span> of 6 accounts</span></div>
+                          <div class="ant-table-wrap" tabindex="0" role="region" aria-label="Scrollable customer table">
+                            <table class="ant-table"><thead><tr><th scope="col">Customer</th><th scope="col">Plan</th><th scope="col" class="ant-secondary">Status</th><th scope="col">Monthly revenue</th><th scope="col" class="ant-secondary">Last active</th></tr></thead>
+                              <tbody>
+                                <tr data-ant-row data-name="Acme Studios acme studios scale" data-status="Active"><td><button type="button" class="ant-account" data-ant-account="Acme Studios, Scale plan, Active"><span class="ant-logo logo-iris" aria-hidden="true">A</span><span><strong>Acme Studios</strong><small>acme.studio</small></span></button></td><td>Scale</td><td class="ant-secondary"><span class="ant-tag tag-green"><i aria-hidden="true"></i>Active</span></td><td>$2,480</td><td class="ant-secondary">Just now</td></tr>
+                                <tr data-ant-row data-name="Northstar Labs northstar labs growth" data-status="Active"><td><button type="button" class="ant-account" data-ant-account="Northstar Labs, Growth plan, Active"><span class="ant-logo logo-blue" aria-hidden="true">N</span><span><strong>Northstar Labs</strong><small>northstarlabs.io</small></span></button></td><td>Growth</td><td class="ant-secondary"><span class="ant-tag tag-green"><i aria-hidden="true"></i>Active</span></td><td>$980</td><td class="ant-secondary">12 min ago</td></tr>
+                                <tr data-ant-row data-name="Fabric and Form fabric &amp; form scale" data-status="Active"><td><button type="button" class="ant-account" data-ant-account="Fabric &amp; Form, Scale plan, Active"><span class="ant-logo logo-clay" aria-hidden="true">F</span><span><strong>Fabric &amp; Form</strong><small>fabricandform.co</small></span></button></td><td>Scale</td><td class="ant-secondary"><span class="ant-tag tag-green"><i aria-hidden="true"></i>Active</span></td><td>$2,480</td><td class="ant-secondary">1 hr ago</td></tr>
+                                <tr data-ant-row data-name="Juniper Works juniper works starter" data-status="Trial"><td><button type="button" class="ant-account" data-ant-account="Juniper Works, Starter trial, 6 days remaining"><span class="ant-logo logo-green" aria-hidden="true">J</span><span><strong>Juniper Works</strong><small>juniper.works</small></span></button></td><td>Starter</td><td class="ant-secondary"><span class="ant-tag tag-blue"><i aria-hidden="true"></i>Trial</span></td><td>$0</td><td class="ant-secondary">Yesterday</td></tr>
+                                <tr data-ant-row data-name="Kite and Co kite & co growth" data-status="Overdue"><td><button type="button" class="ant-account" data-ant-account="Kite &amp; Co., Growth plan, payment overdue"><span class="ant-logo logo-amber" aria-hidden="true">K</span><span><strong>Kite &amp; Co.</strong><small>kiteandco.design</small></span></button></td><td>Growth</td><td class="ant-secondary"><span class="ant-tag tag-red"><i aria-hidden="true"></i>Overdue</span></td><td>$490</td><td class="ant-secondary">4 days ago</td></tr>
+                                <tr data-ant-row data-name="Meridian Health meridian health scale" data-status="Active"><td><button type="button" class="ant-account" data-ant-account="Meridian Health, Scale plan, Active"><span class="ant-logo logo-teal" aria-hidden="true">M</span><span><strong>Meridian Health</strong><small>meridian.health</small></span></button></td><td>Scale</td><td class="ant-secondary"><span class="ant-tag tag-green"><i aria-hidden="true"></i>Active</span></td><td>$3,200</td><td class="ant-secondary">Just now</td></tr>
+                              </tbody></table>
+                            <div class="ant-empty" data-ant-empty role="status" hidden><span aria-hidden="true">⌕</span><strong>No customers match these filters</strong><p>Try a different search or clear the status filter.</p><button type="button" class="ant-default" data-ant-empty-reset>Clear filters</button></div>
+                          </div>
+                          <footer class="ant-table-footer"><span data-ant-summary>Showing 6 of 6 customers</span><span>Updated just now</span></footer>
+                        </section>
+                        <p class="ant-selected" data-ant-selected><span aria-hidden="true">◉</span> Select a customer to open a quick view.</p>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <p class="stage-announcement" id="demo-announcement" role="status" aria-live="polite"></p>
+            </div>
+
+            <div class="guide-notes">
+              <section class="note-block note-lead"><p class="overline"><span>Character notes</span><i></i><span data-meta-index>01</span></p><h3 data-meta-title>Lightness, in balance.</h3><p data-meta-sentence>Calm surfaces...</p><div class="note-tags" data-meta-tags></div><p class="note-when"><strong>Reach for it when</strong><span data-meta-when></span></p></section>
+              <section class="note-block"><p class="overline">01 <i></i> The visual grammar</p><dl class="spec-grid" data-meta-specs></dl></section>
+              <section class="note-block"><p class="overline">02 <i></i> The tells</p><ul class="trait-list" data-meta-traits></ul></section>
+              <section class="note-block"><p class="overline">03 <i></i> Color roles <small>original specimen palette</small></p><div class="palette-row" data-meta-palette></div><p class="warning-note"><strong>Keep it honest</strong><span data-meta-avoid></span></p></section>
+            </div>
+            <footer class="stage-footer"><a class="text-arrow" data-meta-source href="https://developer.apple.com/design/human-interface-guidelines/layout" target="_blank" rel="noopener noreferrer">Primary source <span aria-hidden="true">↗</span></a><span class="stage-disclaimer">Original CSS specimens, informed by the public guidelines. Not affiliated with or endorsed by the named companies.</span></footer>
+          </div>
+        </div>
+      </section>
+
+      <section id="practice" class="practice" aria-labelledby="practice-title">
+        <div class="wrap">
+          <header class="practice-head"><p class="overline on-dark"><span>02</span><i></i><span>Practice notes</span></p><h2 id="practice-title">A direction is a series of <em>clear choices.</em></h2><p>Style should do quiet work: make the next step easier to see. These four habits translate across all six languages.</p></header>
+          <div class="practice-grid">
+            <article><span class="practice-num">01</span><h3>Start with the task.</h3><p>A card grid is not a product strategy. Decide what the person came to find, compare, or change. Build the hierarchy around that before picking a corner radius.</p><div class="practice-foot">Hierarchy over decoration</div></article>
+            <article><span class="practice-num">02</span><h3>Spend contrast carefully.</h3><p>When everything glows, floats, or shouts in accent color, nothing leads. Reserve emphasis for what matters now; let neutrals do the supporting work.</p><div class="practice-foot">One focal point, not five</div></article>
+            <article><span class="practice-num">03</span><h3>Design the in-between.</h3><p>A beautiful default state is only the opening shot. Focus, hover, empty, loading, error, and success are all part of the product's bedside manner.</p><div class="practice-foot">States are part of the style</div></article>
+            <article><span class="practice-num">04</span><h3>Know the signature.</h3><p>Apple's material works because it is selective. Carbon's sharpness works because it is uncompromising. Apply the idea consistently, and remove what contradicts it.</p><div class="practice-foot">Commit, don't collage</div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="takeaway" aria-labelledby="takeaway-title">
+        <div class="wrap takeaway-grid">
+          <div><p class="overline"><span>03</span><i></i><span>Take the guide with you</span></p><h2 id="takeaway-title">Give your agent<br>a <em>point of view.</em></h2><p>This whole field guide is a Codex skill. It helps choose a language, apply its tokens, and question whether the result actually has the intended character.</p><a class="takeaway-button" href="https://github.com/jianjungki/ui-design-languages" target="_blank" rel="noopener noreferrer">Browse the GitHub repository <span aria-hidden="true">↗</span></a></div>
+          <div class="install-card"><div class="install-top"><span>Install from GitHub</span><button type="button" id="copy-install" aria-label="Copy installation commands">Copy</button></div><pre><code><span class="code-muted"># Clone into your Codex skills folder</span>
+git clone https://github.com/jianjungki/ui-design-languages.git \
+  ~/.codex/skills/ui-design-languages</code></pre><p class="install-live" id="copy-status" role="status" aria-live="polite"></p><div class="install-meta"><span>Markdown + CSS</span><span>Zero dependencies</span><span>MIT</span></div></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer wrap"><a class="brand compact" href="#top" aria-label="Back to top"><span class="brand-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Interface<br>Field Guide</span></a><p>An independent study of interface character.<br>Not affiliated with Apple, Google, Microsoft, IBM, Atlassian, or Ant Group.</p><a class="text-arrow" href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
+  </div>
+</body>
+</html>

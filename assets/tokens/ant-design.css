@@ -1,0 +1,40 @@
+/* Original web adaptation; real Ant apps should use antd design tokens. */
+:root, [data-theme="light"] {
+  --ant-canvas: #f2f5f9;
+  --ant-surface: #ffffff;
+  --ant-subtle: #f7f9fc;
+  --ant-ink: #152033;
+  --ant-muted: #586579;
+  --ant-primary: #1558c9;
+  --ant-primary-hover: #0e46a8;
+  --ant-on-primary: #ffffff;
+  --ant-primary-soft: #e9f1ff;
+  --ant-border: #d8e0ec;
+  --ant-success-bg: #e2f5e9;
+  --ant-success-ink: #1a613d;
+  --ant-warn-bg: #fff0d9;
+  --ant-warn-ink: #76480b;
+  --ant-danger-bg: #ffe3e0;
+  --ant-danger-ink: #8c2b23;
+  --ant-radius-s: 6px;
+  --ant-radius-m: 10px;
+  --ant-ease: cubic-bezier(0.215, 0.61, 0.355, 1);
+}
+[data-theme="dark"] {
+  --ant-canvas: #0f131b;
+  --ant-surface: #171d29;
+  --ant-subtle: #202838;
+  --ant-ink: #f3f6fb;
+  --ant-muted: #b2becf;
+  --ant-primary: #86b4ff;
+  --ant-primary-hover: #a6cbff;
+  --ant-on-primary: #082044;
+  --ant-primary-soft: #213555;
+  --ant-border: #364357;
+  --ant-success-bg: #1c4937;
+  --ant-success-ink: #b5efd0;
+  --ant-warn-bg: #513a19;
+  --ant-warn-ink: #fbd99e;
+  --ant-danger-bg: #572a2b;
+  --ant-danger-ink: #ffc9c4;
+}

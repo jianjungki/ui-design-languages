@@ -1,0 +1,31 @@
+/* Original desktop web adaptation, not a Microsoft distribution. */
+:root, [data-theme="light"] {
+  --fluent-canvas: #f1f3f6;
+  --fluent-surface: #ffffff;
+  --fluent-layer: #f7f9fc;
+  --fluent-ink: #1b1f25;
+  --fluent-muted: #566170;
+  --fluent-accent: #1558b0;
+  --fluent-accent-hover: #0f458f;
+  --fluent-on-accent: #ffffff;
+  --fluent-accent-soft: #e8f1fc;
+  --fluent-stroke: #d7dee8;
+  --fluent-acrylic: rgba(250, 252, 255, 0.8);
+  --fluent-radius-s: 6px;
+  --fluent-radius-m: 10px;
+  --fluent-space: 4px;
+  --fluent-ease: cubic-bezier(0.1, 0.9, 0.2, 1);
+}
+[data-theme="dark"] {
+  --fluent-canvas: #111317;
+  --fluent-surface: #1c2027;
+  --fluent-layer: #242932;
+  --fluent-ink: #f4f6f9;
+  --fluent-muted: #b3bec9;
+  --fluent-accent: #78b0ff;
+  --fluent-accent-hover: #a0c8ff;
+  --fluent-on-accent: #072040;
+  --fluent-accent-soft: #203753;
+  --fluent-stroke: #37414f;
+  --fluent-acrylic: rgba(29, 34, 42, 0.84);
+}

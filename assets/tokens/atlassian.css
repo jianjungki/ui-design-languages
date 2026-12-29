@@ -1,0 +1,46 @@
+/* Original collaboration-theme interpretation, not an Atlassian package. */
+:root, [data-theme="light"] {
+  --atlas-background: #f0f3f8;
+  --atlas-surface: #ffffff;
+  --atlas-nav: #eaf0f8;
+  --atlas-ink: #18243a;
+  --atlas-muted: #536278;
+  --atlas-accent: #1357c5;
+  --atlas-accent-hover: #0d449e;
+  --atlas-on-accent: #ffffff;
+  --atlas-accent-soft: #e5eeff;
+  --atlas-stroke: #d5ddea;
+  --atlas-progress-bg: #ddeaff;
+  --atlas-progress-ink: #17458c;
+  --atlas-review-bg: #ebe0fd;
+  --atlas-review-ink: #52348a;
+  --atlas-done-bg: #d8f2e3;
+  --atlas-done-ink: #145638;
+  --atlas-blocked-bg: #ffe2d9;
+  --atlas-blocked-ink: #842e16;
+  --atlas-radius-s: 6px;
+  --atlas-radius-m: 10px;
+  --atlas-radius-l: 14px;
+  --atlas-space: 8px;
+  --atlas-ease: cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+[data-theme="dark"] {
+  --atlas-background: #10151f;
+  --atlas-surface: #1b2431;
+  --atlas-nav: #151d2a;
+  --atlas-ink: #f0f4fa;
+  --atlas-muted: #b2c0d2;
+  --atlas-accent: #8ab4ff;
+  --atlas-accent-hover: #b0ceff;
+  --atlas-on-accent: #0c2145;
+  --atlas-accent-soft: #203c69;
+  --atlas-stroke: #334155;
+  --atlas-progress-bg: #223e69;
+  --atlas-progress-ink: #c0d6ff;
+  --atlas-review-bg: #3f305a;
+  --atlas-review-ink: #e0ccff;
+  --atlas-done-bg: #214c39;
+  --atlas-done-ink: #b7f1d2;
+  --atlas-blocked-bg: #592c22;
+  --atlas-blocked-ink: #ffcdbf;
+}

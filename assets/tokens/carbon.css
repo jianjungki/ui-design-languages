@@ -1,0 +1,41 @@
+/* Original web adaptation; consult IBM Carbon for production themes. */
+:root, [data-theme="light"] {
+  --carbon-canvas: #f4f4f4;
+  --carbon-surface: #ffffff;
+  --carbon-layer: #f4f4f4;
+  --carbon-ink: #161616;
+  --carbon-muted: #525252;
+  --carbon-action: #0f62fe;
+  --carbon-action-hover: #0353e9;
+  --carbon-action-text: #0043ce;
+  --carbon-on-action: #ffffff;
+  --carbon-action-soft: #edf4ff;
+  --carbon-stroke: #c6c6c6;
+  --carbon-ok-bg: #def9e5;
+  --carbon-ok-ink: #0e6027;
+  --carbon-warn-bg: #fcf4d6;
+  --carbon-warn-ink: #684e00;
+  --carbon-bad-bg: #ffd7d9;
+  --carbon-bad-ink: #750e13;
+  --carbon-radius: 0px;
+  --carbon-space: 8px;
+}
+[data-theme="dark"] {
+  --carbon-canvas: #161616;
+  --carbon-surface: #262626;
+  --carbon-layer: #333333;
+  --carbon-ink: #f4f4f4;
+  --carbon-muted: #c6c6c6;
+  --carbon-action: #78a9ff;
+  --carbon-action-hover: #a5c8ff;
+  --carbon-action-text: #78a9ff;
+  --carbon-on-action: #001d3d;
+  --carbon-action-soft: #203654;
+  --carbon-stroke: #525252;
+  --carbon-ok-bg: #194b2c;
+  --carbon-ok-ink: #a7f0ba;
+  --carbon-warn-bg: #4d3b09;
+  --carbon-warn-ink: #f9df8a;
+  --carbon-bad-bg: #64191d;
+  --carbon-bad-ink: #ffb8ba;
+}

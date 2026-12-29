@@ -1,0 +1,5 @@
+interface:
+  display_name: "UI Design Languages"
+  short_description: "Choose and apply six major UI design languages"
+  brand_color: "#225CE5"
+  default_prompt: "Use $ui-design-languages to choose a design language and apply it to my product interface."
