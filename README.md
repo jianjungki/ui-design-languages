@@ -11,6 +11,8 @@
 
 ![The Interface Field Guide homepage and selected specimen](docs/previews/overview.png)
 
+**Open the live field guide:** https://jianjungki.github.io/ui-design-languages/
+
 ## Try the field guide
 
 The site is zero-build, uses local open-source fonts, and has no runtime dependencies. Open `site/index.html` directly, or serve it locally for the best experience:
@@ -72,6 +74,7 @@ Or ask it to implement a calm personal reading app, compare Apple HIG with Fluen
 │   ├── tokens/*.css               # Original themeable tokens for each language
 │   └── fonts/                     # Bundled latin fonts + licenses for offline rendering
 ├── site/                          # Interactive field guide and six original apps
+├── .github/workflows/             # Pages preview + quality checks in CI
 ├── scripts/
 │   ├── serve.py                   # Local static preview
 │   ├── validate.py                # Catalog, markup, token and link validation

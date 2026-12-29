@@ -1,0 +1,36 @@
+name: Check the skill and field guide
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Validate the project
+        shell: bash
+        run: |
+          python scripts/validate.py
+          python scripts/check_contrast.py "#161616" "#FFFFFF"
+          python -m unittest discover -s tests -v
+          node --check site/js/data.js
+          node --check site/js/site.js

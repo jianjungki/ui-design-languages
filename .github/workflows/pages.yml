@@ -1,0 +1,65 @@
+name: Publish field guide
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - "assets/tokens/**"
+      - "assets/fonts/**"
+      - "assets/icon.svg"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Prepare the static site
+        shell: bash
+        run: |
+          mkdir --parents _site/assets
+          cp --recursive site _site/site
+          cp --recursive assets/tokens _site/assets/tokens
+          cp --recursive assets/fonts _site/assets/fonts
+          cp assets/icon.svg _site/assets/icon.svg
+          cat > _site/index.html <<'HTML'
+          <!doctype html>
+          <html lang="en">
+          <head>
+            <meta charset="utf-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1">
+            <meta http-equiv="refresh" content="0; url=site/">
+            <link rel="canonical" href="site/">
+            <title>Interface Field Guide</title>
+          </head>
+          <body><p><a href="site/">Open the Interface Field Guide</a></p></body>
+          </html>
+          HTML
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload the site artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
